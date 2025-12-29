@@ -1,2 +1,11 @@
 # mortgage-default-risk
-Credit risk modeling project that predicts mortgage default probability and evaluates lending decisions using profit and loss simulation under different interest rate scenarios.
+
+# Mortgage Default Risk Modeling with Profit-Based Decisions
+
+## 1. Business Problem
+## 2. Data Overview
+## 3. Feature Engineering & Preprocessing
+## 4. Modeling Strategy
+## 5. Model Evaluation
+## 6. Profit & Loss Simulation
+## 7. Key Takeaways
